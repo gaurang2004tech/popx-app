@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #e5e5e5; /* Outer background to see the mobile frame clearly */
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 375px; /* Mobile width */
+  min-height: 100vh;
+  background-color: #F7F8F9;
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow-x: hidden;
+}
+
+.screen {
+  padding: 30px 20px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1 {
+  font-size: 28px;
+  color: #1D2226;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  color: #8A8A8A;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: opacity 0.2s;
+}
+
+button:active {
+  opacity: 0.8;
+}
+
+.btn-primary {
+  background-color: #6C25FF;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #CBC9FF;
+  color: #1D2226;
+}
+
+.btn-disabled {
+  background-color: #CBCBCB;
+  color: white;
+  margin-top: 10px;
+}
+
+/* Welcome Screen */
+.welcome-screen {
+  justify-content: flex-end;
+  padding-bottom: 40px;
+}
+
+/* Forms */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex-grow: 1;
+}
+
+.input-group {
+  position: relative;
+  margin-top: 10px;
+}
+
+.input-group label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background-color: #F7F8F9;
+  padding: 0 4px;
+  font-size: 12px;
+  color: #6C25FF;
+  font-weight: 500;
+}
+
+.input-group label span, .radio-group span {
+  color: red;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 16px 14px;
+  border: 1px solid #CBCBCB;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 14px;
+  color: #1D2226;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #6C25FF;
+}
+
+.radio-group p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #1D2226;
+}
+
+.radio-options {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.radio-options input[type="radio"] {
+  accent-color: #6C25FF;
+  width: 18px;
+  height: 18px;
+}
+
+.form-submit {
+  margin-top: auto; /* Pushes button to bottom */
+}
+
+/* Profile Screen */
+.profile-screen {
+  padding: 0;
+  background-color: #FFFFFF;
+}
+
+.profile-header {
+  padding: 20px;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #EAEAEA;
+}
+
+.profile-header h2 {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.profile-content {
+  padding: 30px 20px;
+  background-color: #F7F8F9;
+  height: 100%;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.avatar-container {
+  position: relative;
+}
+
+.avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #6C25FF;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+}
+
+.user-details h3 {
+  font-size: 18px;
+  color: #1D2226;
+  margin-bottom: 4px;
+}
+
+.user-details p {
+  font-size: 14px;
+  color: #8A8A8A;
+}
+
+.bio {
+  font-size: 14px;
+  color: #1D2226;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.dashed-line {
+  border: none;
+  border-top: 1px dashed #CBCBCB;
+}
+
+
+/* Coin Annotations */
+.coin {
+  position: absolute;
+  background-color: #EBB600; /* Matching the yellow from the mockup */
+  color: #FFFFFF;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
